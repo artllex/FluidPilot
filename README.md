@@ -29,7 +29,7 @@ Gotowy pakiet znajduje się w katalogu `dist`. Do ręcznych testów otwórz `abo
 ### Instalacja userscriptu
 
 1. Zainstaluj [Violentmonkey](https://violentmonkey.github.io/).
-2. Otwórz [FluidPilot.user.js](https://raw.githubusercontent.com/Artllex/FluidPilot/main/FluidPilot.user.js).
+2. Otwórz [FluidPilot.user.js](https://raw.githubusercontent.com/artllex/FluidPilot/main/FluidPilot.user.js).
 3. Potwierdź instalację userscriptu.
 
 FluidPilot obecnie rozpoznaje potwierdzony układ Fluid Playera przez selektory `#thisPlayer` i powiązane elementy osi czasu. Obsługa kolejnych wariantów odtwarzacza będzie dodawana stopniowo.
@@ -61,7 +61,7 @@ The packaged extension is available in `dist`. For manual testing, open `about:d
 ### Userscript installation
 
 1. Install [Violentmonkey](https://violentmonkey.github.io/).
-2. Open [FluidPilot.user.js](https://raw.githubusercontent.com/Artllex/FluidPilot/main/FluidPilot.user.js).
+2. Open [FluidPilot.user.js](https://raw.githubusercontent.com/artllex/FluidPilot/main/FluidPilot.user.js).
 3. Confirm userscript installation.
 
 FluidPilot currently recognizes the confirmed Fluid Player layout through `#thisPlayer` and its related timeline elements. Support for more player variants will be added incrementally.

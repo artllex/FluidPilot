@@ -4,10 +4,10 @@
 // @version      3.0
 // @description  Skróty, pętla Z/X, eksport GIF/wideo, globalne 5% głośności i live preview
 // @match        *://*/*
-// @homepageURL  https://github.com/Artllex/FluidPilot
-// @supportURL   https://github.com/Artllex/FluidPilot/issues
-// @updateURL    https://raw.githubusercontent.com/Artllex/FluidPilot/main/FluidPilot.user.js
-// @downloadURL  https://raw.githubusercontent.com/Artllex/FluidPilot/main/FluidPilot.user.js
+// @homepageURL  https://github.com/artllex/FluidPilot
+// @supportURL   https://github.com/artllex/FluidPilot/issues
+// @updateURL    https://raw.githubusercontent.com/artllex/FluidPilot/main/FluidPilot.user.js
+// @downloadURL  https://raw.githubusercontent.com/artllex/FluidPilot/main/FluidPilot.user.js
 // @grant        GM_addStyle
 // @grant        GM_getValue
 // @grant        GM_setValue
