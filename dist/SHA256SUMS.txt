@@ -1,0 +1,1 @@
+1b08c07e02b0cfc3dae5011e567a5be66c4264cd6b96d53042cd446918ff4b9b  FluidPilot-3.2.0.xpi
